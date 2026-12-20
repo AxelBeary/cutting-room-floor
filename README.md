@@ -6,6 +6,12 @@
 
 这里收录从 Jigsaw Puzzles 等项目的实际开发过程里沉淀出来的对外发表物：论文、方法论、技术博客、踩坑录，以及一路上积累下来还能给别人看的材料、图表和数据。游戏仓里的代码是正片，这里是从中被剪下来、单独看才有意思的部分。
 
+> **维护者声明 / Maintainer's statement**
+>
+> 我不欢迎 Anthropic 的模型（包括 Claude），也不欢迎 Anthropic 公司的产品与软件生态使用我的软件和作品。I do not welcome the use of my software or other work by Anthropic's models (including Claude) or by Anthropic's products and software ecosystem.
+>
+> 本声明仅表达维护者立场，不改变本项目的许可证。This statement reflects the maintainer's position only and does not modify the project's license.
+
 ## 目录导览
 
 | 路径 | 入库 | 说明 |
